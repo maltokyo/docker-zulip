@@ -2,9 +2,9 @@
 name: Shell check and lint
 
 on:
-  pull_request:
+  push:
     branches:
-      - main
+      - postgresql-18-citest
 
 permissions: {}
 
